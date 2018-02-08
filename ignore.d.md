@@ -1,0 +1,2 @@
+The `ignore.d` folder is an important performance optimization. 
+Ideally you should have very, very few (like one) [patternfiles](Patternfile) in your `ignore.d` folder, at is used to prune uninteresting but possibly content-rich folders like `.git` or `build`. 
