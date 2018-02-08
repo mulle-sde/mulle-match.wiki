@@ -2,10 +2,10 @@ A pattern is basically the same as [bash pattern matching](https://www.gnu.org/s
 
 Pattern           | Description
 ------------------|------------------------
-`expr/`      	   | Matches any file or folder matched by expr and it's recursive contents
+`expr/`  	  | Matches any file or folder matched by expr and it's recursive contents
 `/expr`           | Matches expr only if it matches from the start
-!<expr>           | Negate expression. It's not possible to negate a negated expression.
-<expr>            | All other expressions match filenames.
+`!<expr>`         | Negate expression. It's not possible to negate a negated expression.
+`<expr>`          | All other expressions match filenames.
 
 Examples:
 
