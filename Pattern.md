@@ -9,13 +9,13 @@ Pattern           | Description
 
 Examples:
 
-Pattern | bash pattern | Description
---------|--------------|-----------------------
-x       | */x|x        | Match "x" anywhere
-*.c     | */*.c|*.c    | Match files with .c extension anywhere
-/x      | x            | Match "x" only in the top folder
-x/      | */x/*|x/*    | Match anything below a folder named "x" 
-/x/     | x/*          | Match anything below a top folder named "x"  
+Pattern   | bash pattern | Description
+----------|--------------|-----------------------
+`x`       | `*/x|x`      | Match "x" anywhere
+`*.c`     | `*/*.c|*.c`  | Match files with .c extension anywhere
+`/x`      | `x`          | Match "x" only in the top folder
+`x/`      | `*/x/*|x/*`  | Match anything below a folder named "x" 
+`/x/`     | `x/*`        | Match anything below a top folder named "x"  
 
 
 Here is a simple example to match `.txt` files that are stored somewhere inside
