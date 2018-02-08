@@ -1,0 +1,1 @@
+Where your [patternfiles](Patternfile) reside. Every project should have one.
