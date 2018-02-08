@@ -22,7 +22,7 @@ Here is a simple example to match `.txt` files that are stored somewhere inside
 the doc folder or subfolders. But it avoids those, that are in an "old" folder.
 
 ```
+# txt only please, no old stuff
 /doc/*.txt
 !old/
-EOF
 ```
