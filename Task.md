@@ -15,3 +15,5 @@ task_hello_main()
    echo "VfL Bochum 1848"
 }
 ```
+
+You can manage tasks using the `mulle-monitor task` command.
