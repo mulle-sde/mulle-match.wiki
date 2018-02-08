@@ -22,8 +22,6 @@ Here is a simple example to match `.txt` files that are stored somewhere inside
 the doc folder or subfolders. But it avoids those, that are in an "old" folder.
 
 ```
-mkdir .mulle-monitor/etc/match.d
-cat <<EOF > .mulle-monitor/etc/match.d/00-doc-all
 /doc/*.txt
 !old/
 EOF
