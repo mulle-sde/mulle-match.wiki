@@ -35,7 +35,7 @@ patterndir_match()
 ```
 
 
-The results of the *patterns* are ANDed together:
+If you were just to consider non-inverted patterns, then a patternfile is the OR of all patterns:
 
 ```
 patternfile_match()
@@ -44,9 +44,35 @@ patternfile_match()
    do
       case "x/foo.c" in
          ${pattern})
-            return $NO
+            return $YES
       ;;
    done
-   return $YES
+   return $NO
+}
+```
+
+It gets trickier with inverted patterns though, as these introduce a NAND. So patterns are evaluated from top to bottom. An inverted pattern that matches, negates any prior match.
+
+
+```
+patternfile_match()
+{
+   matches=$NO
+   while read pattern
+   do
+      case "!x/foo.c" in
+         ${pattern})
+            matches=$NO
+            continue
+         ;;
+      esac
+
+      case "x/foo.c" in
+         ${pattern})
+            matches=$YES
+      ;;
+      esac
+   done
+   return $matches
 }
 ```
