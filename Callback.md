@@ -12,6 +12,9 @@ Number | Argument | Description
  $2    | action   | One of three possible strings: "create" "modify" "update"
  $3    | category | The optional category of the matching file
 
+> If you get all empty arguments, it means that this is a "manual" update triggered by 
+> `mulle-monitor update` 
+
 Some environment variables will be available:
 
 Variable                          | Description
