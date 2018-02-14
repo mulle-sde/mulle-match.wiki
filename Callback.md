@@ -1,6 +1,6 @@
-> Each *patternfile* has the form `<digits>-<type>--<category>`.
+> Each *patternfile* has the form `<digits>-<callback>--<category>`.
 
-The *type* identifier gets the string '-callback' appended to form the
+The *callback* identifier gets the string '-callback' appended to form the
 name of the  callback executable. This executable must be located in
 `${MULLE_MONITOR_DIR}/bin`.
 
