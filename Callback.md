@@ -12,8 +12,8 @@ Number | Argument | Description
  $2    | action   | One of three possible strings: "create" "modify" "update"
  $3    | category | The optional category of the matching file
 
-> If you get all empty arguments, it means that this is a "manual" update triggered by 
-> `mulle-monitor update` 
+> Remember that `mulle-monitor callback` allows the caller to manually pass any argument he sees fit.
+> **mulle-sde** uses this to get a taskname back to run its update functionality.
 
 Some environment variables will be available:
 
