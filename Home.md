@@ -18,6 +18,7 @@
 
 * [Callback](Callback)
 
-## Internals
+## Running
 
-* [The -i option on run](The--i-option-on-run)
+* [The --ignore option](The-ignore-option-on-run)
+* [The --synchronous and --pause options](The---synchronous-and---pause-options-on-run)
