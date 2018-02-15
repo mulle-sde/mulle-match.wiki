@@ -18,3 +18,6 @@
 
 * [Callback](Callback)
 
+## Internals
+
+* [Internals](Internals)
