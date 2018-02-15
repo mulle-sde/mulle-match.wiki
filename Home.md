@@ -20,4 +20,4 @@
 
 ## Internals
 
-* [Internals](Internals)
+* [The -i option on run](The--i-option-on-run)
