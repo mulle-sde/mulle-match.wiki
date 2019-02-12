@@ -1,24 +1,9 @@
-## Matching
+## Patterns
 
-* [Filename](https://github.com/mulle-sde/mulle-monitor/wiki/Filename)
-* [Pattern](https://github.com/mulle-sde/mulle-monitor/wiki/Pattern)
-* [Patternfile naming scheme](https://github.com/mulle-sde/mulle-monitor/wiki/Patternfile---naming-scheme)
+* [Pattern](Pattern)
+* [Patternfile naming scheme](Patternfile---naming-scheme)
+* [Folder search order of ignore.d and match.d](Folder-search-order-of-ignore.d-and-match.d)
 
-<p>
+## Misc
 
-* [The matching algorithm explained](https://github.com/mulle-sde/mulle-monitor/wiki/The-matching-algorithm-explained)
-* [Folder search order of ignore.d and match.d](https://github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)
-
-## Tasks
-
-* [Task](Task)
-
-
-## Callbacks
-
-* [Callback](Callback)
-
-## Running
-
-* [The --ignore option](The-ignore-option-on-run)
-* [The --synchronous and --pause options](The---synchronous-and---pause-options-on-run)
+* [The matching algorithm explained](The-matching-algorithm-explained)
